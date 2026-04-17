@@ -1,0 +1,398 @@
+{
+  "Adristyrannus": [
+    "Acephate, Malathion, Permethrin"
+  ],
+  "Aleurocanthus spiniferus": [
+    "Imidacloprid, Acetamiprid, Chlorpyrifos"
+  ],
+  "Ampelophaga": [
+    "Chlorpyrifos, Methoxyfenozide, Spinosad"
+  ],
+  "Aphis citricola Vander Goot": [
+    "Imidacloprid, Thiacloprid, Thiamethoxam"
+  ],
+  "Apolygus lucorum": [
+    "Lambda-cyhalothrin, Chlorpyrifos, Imidacloprid"
+  ],
+  "Bactrocera tsuneonis": [
+    "Spinosad, Malathion, Dimethoate"
+  ],
+  "Beet spot flies": [
+    "Dimethoate, Chlorpyrifos, Carbaryl"
+  ],
+  "Black hairy": [
+    "Carbaryl, Malathion, Permethrin, Cyfluthrin"
+  ],
+  "Brevipoalpus lewisi McGregor": [
+    "Abamectin, Bifenazate, Fenpyroximate, Spiromesifen"
+  ],
+  "Ceroplastes rubens": [
+    "Imidacloprid, Acetamiprid, Buprofezin, Thiamethoxam"
+  ],
+  "Chlumetia transversa": [
+    "Imidacloprid, Chlorpyrifos, Cypermethrin, Acetamiprid"
+  ],
+  "Chrysomphalus aonidum": [
+    "Imidacloprid, Abamectin, Acetamiprid, Buprofezin"
+  ],
+  "Cicadella viridis": [
+    "Imidacloprid, Thiacloprid, Dinotefuran, Thiamethoxam"
+  ],
+  "Cicadellidae": [
+    "Imidacloprid, Thiacloprid, Dinotefuran, Thiamethoxam"
+  ],
+  "Colomerus vitis": [
+    "Bifenazate, Fenpyroximate, Abamectin, Hexythiazox"
+  ],
+  "Dacus dorsalis(Hendel)": [
+    "Malathion, Diazinon, Fenthion"
+  ],
+  "Dasineura sp": [
+    "Imidacloprid, Acephate, Chlorpyrifos"
+  ],
+  "Deporaus marginatus Pascoe": [
+    "Carbaryl, Chlorpyrifos, Imidacloprid"
+  ],
+  "Erythroneura apicalis": [
+    "Carbaryl, Diazinon, Malathion"
+  ],
+  "Field Cricket": [
+    "Carbaryl, Permethrin, Cyfluthrin"
+  ],
+  "Fruit piercing moth": [
+    "Carbaryl, Malathion, Pyrethroids"
+  ],
+  "Gall fly": [
+    "Chlorpyrifos, Malathion, Methomyl"
+  ],
+  "Icerya purchasi Maskell": [
+    "Imidacloprid, Dinotefuran, Acetamiprid"
+  ],
+  "Indigo caterpillar": [
+    "Carbaryl, Imidacloprid, Acephate"
+  ],
+  "Jute Stem Weevil": [
+    "Carbaryl, Chlorpyrifos, Lambda-cyhalothrin"
+  ],
+  "Jute aphid": [
+    "Thiamethoxam, Imidacloprid, Clothianidin"
+  ],
+  "Jute hairy": [
+    "Imidacloprid, Chlorpyrifos, Lambda-cyhalothrin"
+  ],
+  "Jute red mite": [
+    "Bifenthrin, Spiromesifen, Fenpropathrin"
+  ],
+  "Jute semilooper": [
+    "Chlorpyrifos, Emamectin benzoate, Indoxacarb"
+  ],
+  "Jute stem girdler": [
+    "Chlorpyrifos, Carbofuran, Phorate"
+  ],
+  "Jute stick insect": [
+    "Imidacloprid, Thiamethoxam, Chlorpyrifos"
+  ],
+  "Lawana imitata Melichar": [
+    "Imidacloprid, Buprofezin, Thiamethoxam"
+  ],
+  "Leaf beetle": [
+    "Chlorpyrifos, Imidacloprid, Acephate"
+  ],
+  "Limacodidae": [
+    "Bacillus thuringiensis, Chlorpyrifos, Carbaryl"
+  ],
+  "Locust": [
+    "Chlorpyrifos, Deltamethrin, Fenitrothion"
+  ],
+  "Locustoidea": [
+    "Chlorpyrifos, Deltamethrin, Fenitrothion"
+  ],
+  "Lycorma delicatula": [
+    "Dinotefuran, Imidacloprid, Thiamethoxam"
+  ],
+  "Mango flat beak leafhopper": [
+    "Imidacloprid, Thiamethoxam, Dinotefuran"
+  ],
+  "Mealybug": [
+    "Imidacloprid, Clothianidin, Thiamethoxam"
+  ],
+  "Miridae": [
+    "Buprofezin, Clothianidin, Imidacloprid"
+  ],
+  "Nipaecoccus vastalor": [
+    "Acetamiprid, Imidacloprid, Dinotefuran"
+  ],
+  "Panonchus citri McGregor": [
+    "Bifenazate, Spirodiclofen, Pyridaben"
+  ],
+  "Papilio xuthus": [
+    "Bacillus thuringiensis, Spinosad, Methomyl"
+  ],
+  "Parlatoria zizyphus Lucus": [
+    "Chlorpyrifos, Imidacloprid, Spirotetramat"
+  ],
+  "Phyllocnistis citrella Stainton": [
+    "Abamectin, Emamectin benzoate, Spinosad"
+  ],
+  "Phyllocoptes oleiverus ashmead": [
+    "Bifenazate, Abamectin, Spiromesifen"
+  ],
+  "Pieris canidia": [
+    "Bacillus thuringiensis, Cypermethrin, Neem oil"
+  ],
+  "Pod borer": [
+    "Emamectin benzoate, Indoxacarb, Spinosad"
+  ],
+  "Polyphagotars onemus latus": [
+    "Acetamiprid, Bifenazate, Spiromesifen"
+  ],
+  "Potosiabre vitarsis": [
+    "Chlorantraniliprole, Emamectin benzoate, Spinosad"
+  ],
+  "Prodenia litura": [
+    "Chlorantraniliprole, Emamectin benzoate, Spinosad"
+  ],
+  "Pseudococcus comstocki Kuwana": [
+    "Acetamiprid, Bifenthrin, Imidacloprid"
+  ],
+  "Rhytidodera bowrinii white": [
+    "Acephate, Imidacloprid, Methomyl"
+  ],
+  "Rice Stemfly": [
+    "Neonicotinoids, Fipronil, Imidacloprid"
+  ],
+  "Salurnis marginella Guerr": [
+    "Methomyl, Chlorpyrifos, Carbaryl"
+  ],
+  "Scirtothrips dorsalis Hood": [
+    "Spinosad, Abamectin, Imidacloprid"
+  ],
+  "Spilosoma Obliqua": [
+    "Bacillus thuringiensis, Cypermethrin, Chlorantraniliprole"
+  ],
+  "Sternochetus frigidus": [
+    "Chlorpyrifos, Carbaryl, Imidacloprid"
+  ],
+  "Termite": [
+    "Chlorpyrifos, Imidacloprid, Fipronil"
+  ],
+  "Termite odontotermes (Rambur)": [
+    "Chlorpyrifos, Imidacloprid, Fipronil"
+  ],
+  "Tetradacus c Bactrocera minax": [
+    "Malathion, Spinosad, Imidacloprid"
+  ],
+  "Thrips": [
+    "Spinosad, Abamectin, Imidacloprid"
+  ],
+  "Toxoptera aurantii": [
+    "Imidacloprid, Thiamethoxam, Chlorpyrifos"
+  ],
+  "Toxoptera citricidus": [
+    "Imidacloprid, Thiamethoxam, Chlorpyrifos"
+  ],
+  "Trialeurodes vaporariorum": [
+    "Neonicotinoids, Pyrethroids, Imidacloprid"
+  ],
+  "Unaspis yanonensis": [
+    "Imidacloprid, Chlorpyrifos, Abamectin"
+  ],
+  "Viteus vitifoliae": [
+    "Pyrethroids, Organophosphates, Neonicotinoids"
+  ],
+  "Xylotrechus": [
+    "Methoxyfenozide, Chlorpyrifos, Fipronil"
+  ],
+  "Yellow Mite": [
+    "Spiromesifen, Abamectin, Fenazaquin"
+  ],
+  "alfalfa plant bug": [
+    "Imidacloprid, Lambda-cyhalothrin, Chlorpyrifos"
+  ],
+  "alfalfa seed chalcid": [
+    "Azadirachtin, Imidacloprid, Spinosad"
+  ],
+  "alfalfa weevil": [
+    "Chlorpyrifos, Cyfluthrin, Carbaryl"
+  ],
+  "aphids": [
+    "Imidacloprid, Acetamiprid, Thiamethoxam"
+  ],
+  "army worm": [
+    "Chlorpyrifos, Lambda-cyhalothrin, Bifenthrin"
+  ],
+  "asiatic rice borer": [
+    "Emamectin benzoate, Fipronil, Chlorantraniliprole"
+  ],
+  "beet army worm": [
+    "Bacillus thuringiensis, Methoxyfenozide, Spinosad"
+  ],
+  "beet fly": [
+    "Carbaryl, Methomyl, Dimethoate"
+  ],
+  "beet weevil": [
+    "Chlorpyrifos, Carbaryl, Diazinon"
+  ],
+  "beetle": [
+    "Imidacloprid, Carbaryl, Malathion, Cypermethrin"
+  ],
+  "bird cherry-oataphid": [
+    "Imidacloprid, Thiamethoxam, Dinotefuran, Acetamiprid"
+  ],
+  "black cutworm": [
+    "Chlorantraniliprole, Flubendiamide, Emamectin benzoate"
+  ],
+  "blister beetle": [
+    "Carbaryl, Malathion, Pyrethrin, Permethrin"
+  ],
+  "bollworm": [
+    "Chlorantraniliprole, Emamectin benzoate, Spinosad, Indoxacarb"
+  ],
+  "brown plant hopper": [
+    "Imidacloprid, Chlorpyrifos, Buprofezin, Thiamethoxam"
+  ],
+  "cabbage army worm": [
+    "Bacillus thuringiensis, Spinosad, Methomyl, Chlorantraniliprole"
+  ],
+  "cerodonta denticornis": [
+    "Imidacloprid, Thiacloprid, Thiamethoxam, Dinotefuran"
+  ],
+  "corn borer": [
+    "Chlorpyrifos, Emamectin benzoate, Lambda-cyhalothrin, Spinosad"
+  ],
+  "corn earworm": [
+    "Bacillus thuringiensis, Carbaryl, Cypermethrin"
+  ],
+  "cutworm": [
+    "Chlorpyrifos, Diazinon, Methomyl"
+  ],
+  "english grain aphid": [
+    "Imidacloprid, Lambda-cyhalothrin, Pyrethroids"
+  ],
+  "fall armyworm": [
+    "Bacillus thuringiensis, Chlorantraniliprole, Spinosad"
+  ],
+  "flax budworm": [
+    "Chlorpyrifos, Methomyl, Pyrethroids"
+  ],
+  "flea beetle": [
+    "Imidacloprid, Thiamethoxam, Pyrethroids"
+  ],
+  "grain spreader thrips": [
+    "Acephate, Imidacloprid, Thiamethoxam"
+  ],
+  "grasshopper": [
+    "Carbaryl, Malathion, Pyrethroids"
+  ],
+  "green bug": [
+    "Carbaryl, Malathion, Pyrethroids"
+  ],
+  "grub": [
+    "Chlorpyrifos, Imidacloprid, Thiamethoxam"
+  ],
+  "large cutworm": [
+    "Bacillus thuringiensis, Chlorpyrifos, Lambda-cyhalothrin"
+  ],
+  "legume blister beetle": [
+    "Carbaryl, Chlorpyrifos, Lambda-cyhalothrin"
+  ],
+  "longlegged spider mite": [
+    "Abamectin, Bifenazate, Chlorfenapyr"
+  ],
+  "lytta polita": [
+    "Carbaryl, Diazinon, Malathion"
+  ],
+  "meadow moth": [
+    "Bacillus thuringiensis, Chlorpyrifos, Lambda-cyhalothrin"
+  ],
+  "mites": [
+    "Abamectin, Bifenazate, Chlorfenapyr"
+  ],
+  "mole cricket": [
+    "Bifenthrin, Carbaryl, Imidacloprid"
+  ],
+  "odontothrips loti": [
+    "Abamectin, Emamectin benzoate, Spinosad"
+  ],
+  "oides decempunctata": [
+    "Abamectin, Chlorfenapyr, Pyridaben"
+  ],
+  "paddy stem maggot": [
+    "Carbofuran, Chlorpyrifos, Diazinon"
+  ],
+  "parathrene regalis": [
+    "Bacillus thuringiensis, Chlorpyrifos, Imidacloprid"
+  ],
+  "peach borer": [
+    "Chlorpyrifos, Imidacloprid, Lambda-cyhalothrin"
+  ],
+  "penthaleus major": [
+    "Chlorpyrifos, Fenpropathrin, Lambda-cyhalothrin"
+  ],
+  "red spider": [
+    "Abamectin, Bifenazate, Spiromesifen"
+  ],
+  "rice gall midge": [
+    "Cartap hydrochloride, Chlorpyrifos, Fipronil"
+  ],
+  "rice leaf caterpillar": [
+    "Cartap hydrochloride, Chlorantraniliprole, Emamectin benzoate"
+  ],
+  "rice leaf roller": [
+    "Chlorpyrifos, Cypermethrin, Indoxacarb"
+  ],
+  "rice leafhopper": [
+    "Imidacloprid, Thiamethoxam, Chlorpyrifos"
+  ],
+  "rice shell pest": [
+    "Cartap, Methomyl, Carbaryl"
+  ],
+  "rice water weevil": [
+    "Carbofuran, Chlorpyrifos, Imidacloprid"
+  ],
+  "sawfly": [
+    "Malathion, Carbaryl, Cypermethrin"
+  ],
+  "sericaorient alismots chulsky": [
+    "Thiamethoxam, Clothianidin, Imidacloprid"
+  ],
+  "small brown plant hopper": [
+    "Imidacloprid, Chlorpyrifos, Acephate"
+  ],
+  "stem borer": [
+    "Neonicotinoids, Pyrethroids, Chlorantraniliprole"
+  ],
+  "tarnished plant bug": [
+    "Imidacloprid, Lambda-cyhalothrin, Methomyl"
+  ],
+  "therioaphis maculata Buckton": [
+    "Imidacloprid, Acetamiprid, Thiamethoxam"
+  ],
+  "wheat blossom midge": [
+    "Chlorpyrifos, Imidacloprid, Lambda-cyhalothrin"
+  ],
+  "wheat phloeothrips": [
+    "Imidacloprid, Thiamethoxam, Chlorpyrifos"
+  ],
+  "wheat sawfly": [
+    "Chlorpyrifos, Acetamiprid, Imidacloprid"
+  ],
+  "white backed plant hopper": [
+    "Imidacloprid, Thiamethoxam, Chlorpyrifos"
+  ],
+  "white margined moth": [
+    "Chlorantraniliprole, Spinosad, Bacillus thuringiensis"
+  ],
+  "whitefly": [
+    "Imidacloprid, Thiamethoxam, Pyrethroids"
+  ],
+  "wireworm": [
+    "Chlorpyrifos, Imidacloprid, Fipronil"
+  ],
+  "yellow cutworm": [
+    "Chlorpyrifos, Methomyl, Carbaryl"
+  ],
+  "yellow rice borer": [
+    "Chlorpyrifos, Neonicotinoids, Fipronil"
+  ]
+}
